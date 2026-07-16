@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pure Barre（ピュアバー）自由が丘 | 夏の特別美ボディメイクキャンペーン</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts (Jost & Noto Sans JP) -->
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700;800;900&family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        barre: {
+                            red: '#E21A37',
+                            darkred: '#B11226',
+                            black: '#111111',
+                            charcoal: '#222222',
+                            sand: '#FAFAFA',
+                            gray: '#F4F4F5',
+                            border: '#E4E4E7'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans JP', 'sans-serif'],
+                        futura: ['"Futura Std"', '"Futura-Bold"', '"Futura"', 'Jost', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .bg-glass { background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(12px); }
+        .futura-bold-brand { font-family: "Futura Std", "Futura-Bold", "Futura", "Jost", sans-serif; font-weight: 900; letter-spacing: -0.03em; }
+        .text-stroke { -webkit-text-stroke: 1px rgba(255,255,255,0.3); color: transparent; }
+    </style>
+</head>
+<body class="bg-barre-sand text-zinc-800 font-sans antialiased overflow-x-hidden">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-glass border-b border-barre-border/60 transition-all duration-300" id="main-header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <!-- 【公式ロゴの適用】 -->
+                <img src="PureBarre_Logo_Red.png" alt="pure barre" class="h-8 lg:h-10 w-auto object-contain block" id="header-logo-img" onerror="this.onerror=null; this.style.display='none'; document.getElementById('header-logo-svg').classList.remove('hidden');">
+                
+                <div id="header-logo-svg" class="hidden flex items-center space-x-2">
+                    <svg class="h-8 w-8 text-barre-red" viewBox="0 0 100 100" fill="currentColor">
+                        <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="8"/>
+                        <circle cx="50" cy="50" r="35" fill="currentColor"/>
+                        <text x="50" y="54" font-family="'Jost', sans-serif" font-weight="700" font-size="46" fill="white" text-anchor="middle" dominant-baseline="central">p</text>
+                    </svg>
+                    <span class="futura-bold-brand text-2xl text-barre-red lowercase">pure barre</span>
+                </div>
+                <span class="text-xs text-barre-red font-bold tracking-widest border-l-2 border-barre-red pl-2 ml-1">自由が丘</span>
+            </div>
+            <nav class="hidden lg:flex items-center space-x-7 text-xs font-bold uppercase tracking-wider text-barre-charcoal">
+                <a href="#campaign" class="hover:text-barre-red transition-colors">キャンペーン</a>
+                <a href="#classes" class="hover:text-barre-red transition-colors">クラス紹介</a>
+                <a href="#kristin" class="hover:text-barre-red transition-colors">講師紹介</a>
+                <a href="#pricing" class="hover:text-barre-red transition-colors">料金プラン</a>
+                <a href="#access" class="hover:text-barre-red transition-colors">アクセス</a>
+            </nav>
+            <div class="flex items-center space-x-2">
+                <a href="https://reserve.purebarre.jp/home" target="_blank" class="bg-barre-red hover:bg-barre-darkred text-white font-bold py-3 px-5 sm:px-6 rounded-full text-xs sm:text-sm tracking-wider shadow-md transition-all inline-block text-center">
+                    無料体験予約 <i class="fa-regular fa-calendar-check ml-1 sm:ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen pt-24 pb-12 lg:pt-32 flex items-center overflow-hidden bg-white">
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-barre-gray/50 skew-x-12 origin-top-right hidden lg:block"></div>
+        <div class="absolute -top-40 -left-40 w-96 h-96 rounded-full bg-barre-red/[0.03] blur-3xl pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- 左カラム：テキストコンテンツ -->
+                <div class="lg:col-span-6 space-y-6 md:space-y-8 text-left fade-in">
+                    <!-- 夏限定バッジ -->
+                    <div class="inline-flex items-center space-x-2 bg-barre-red text-white px-4 py-1.5 rounded-full text-xs font-bold tracking-widest uppercase shadow-sm">
+                        <i class="fa-solid fa-sun animate-pulse"></i>
+                        <span class="font-futura tracking-widest font-bold text-[11px]">AUTHENTIC US WORKOUT IN JIYUGAOKA</span>
+                    </div>
+                    
+                    <!-- 【キャッチコピー】短くスマートに -->
+                    <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-barre-black leading-tight tracking-tight">
+                        この夏、自分史上最高へ。<br>
+                        誰もが輝くボディーメーク。
+                    </h1>
+                    
+                    <!-- モバイル表示時：写真を配置 -->
+                    <div class="block lg:hidden w-full rounded-2xl overflow-hidden shadow-lg border border-barre-border">
+                        <img src="pywtaktcoxylbvebhrcc.webp" alt="Pure Barre Class" class="w-full h-auto object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80';">
+                    </div>
+                    
+                    <!-- 本場アメリカのレッスンをここ自由が丘で実施中というニュアンス -->
+                    <p class="text-base sm:text-lg text-zinc-600 leading-relaxed font-medium">
+                        本場アメリカの熱気と洗練されたレッスンを、ここ自由が丘で。全米最大級のバーエクササイズ「Pure Barre（ピュアバー）」独自の高効率低衝撃メソッドが日本上陸。男女年齢関係なく、すべての人に最適な最高峰のフィットネス体験を。
+                    </p>
+
+                    <!-- 特典クイックサマリー -->
+                    <div class="grid grid-cols-3 gap-3 max-w-lg">
+                        <div class="bg-barre-sand border border-barre-border p-3 rounded-xl text-center shadow-sm">
+                            <span class="block text-xs text-zinc-500 font-bold">体験レッスン</span>
+                            <span class="text-base sm:text-lg font-futura font-black text-barre-red">¥0 <span class="text-xs">無料</span></span>
+                        </div>
+                        <div class="bg-barre-sand border border-barre-border p-3 rounded-xl text-center shadow-sm">
+                            <span class="block text-xs text-zinc-500 font-bold">翌月会費</span>
+                            <span class="text-base sm:text-lg font-futura font-black text-barre-red">¥0 <span class="text-xs">完全無料</span></span>
+                        </div>
+                        <div class="bg-barre-sand border border-barre-border p-3 rounded-xl text-center shadow-sm flex flex-col justify-center">
+                            <span class="block text-xs text-zinc-500 font-bold">初月プラン</span>
+                            <span class="text-sm sm:text-base font-bold text-barre-black leading-tight">特別会費※</span>
+                        </div>
+                    </div>
+                    <p class="text-[10px] text-zinc-500 ml-1">
+                        ※初月は選択プランにて適用されます。15日以降のご入会は初月プラン会費が半額となります。
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 items-center">
+                        <a href="https://reserve.purebarre.jp/home" target="_blank" class="w-full sm:w-auto text-center bg-barre-red hover:bg-barre-darkred text-white font-futura font-black py-4 px-10 rounded-full text-lg shadow-xl hover:shadow-2xl transition-all transform hover:-translate-y-0.5">
+                            FREE TRIAL <i class="fa-regular fa-calendar-check ml-2"></i>無料体験を予約する
+                        </a>
+                        <span class="text-xs text-zinc-500 font-semibold">
+                            <i class="fa-regular fa-clock mr-1"></i>スマホで1分完了・手ぶら体験OK!
+                        </span>
+                    </div>
+                </div>
+                
+                <!-- 右カラム：【カラー対応のトップページヒーロー写真】 -->
+                <div class="lg:col-span-6 hidden lg:block fade-in">
+                    <div class="relative w-full aspect-[4/3] xl:aspect-[1.35] rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-zinc-900 group">
+                        <img src="pywtaktcoxylbvebhrcc.webp" 
+                             alt="Pure Barre Jiyugaoka Class Experience" 
+                             class="w-full h-full object-cover object-center saturate-110 contrast-105 transition-transform duration-700 group-hover:scale-105"
+                             onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?auto=format&fit=crop&w=1000&q=80';">
+                        
+                        <!-- 写真を引き立てるブレンドグラデーション -->
+                        <div class="absolute inset-0 bg-gradient-to-t from-barre-black/40 via-transparent to-transparent"></div>
+                        
+                        <!-- 写真上のオーバーレイブランドテキスト -->
+                        <div class="absolute bottom-6 left-6 text-white text-left">
+                            <p class="font-futura font-bold text-lg tracking-widest text-barre-red uppercase">LIFT. TONE. BURN.</p>
+                            <p class="text-xs text-zinc-200 mt-1">自由が丘スタジオ 実際のレッスン風景</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SNS & Video Section (Digital Stack Inspired Layout) -->
+    <section class="py-12 bg-barre-charcoal text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="space-y-2">
+                        <p class="font-futura font-bold text-sm tracking-widest text-barre-red uppercase">Official Channels</p>
+                        <h2 class="text-2xl sm:text-3xl font-black tracking-tight">最新のレッスン風景や情報をチェック！</h2>
+                    </div>
+                    <p class="text-sm text-zinc-400 leading-relaxed">
+                        公式SNSでは、自由が丘スタジオの日常や、自宅でも試せる簡単なストレッチ方法、メンバー様のリアルな声を配信中。LINE公式アカウントへのご登録で、お得なゲリラクーポンや空き状況もすぐに確認できます。
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <a href="https://page.line.me/750nbbpl?oat_content=url&openQrModal=true" target="_blank" class="flex items-center justify-between bg-[#06C755] hover:bg-[#05b04b] text-white p-4 rounded-xl font-bold transition-all shadow-md">
+                            <span class="flex items-center"><i class="fa-brands fa-line text-2xl mr-3"></i> 公式LINEに登録</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-sm opacity-80"></i>
+                        </a>
+                        <a href="https://www.instagram.com/purebarre_japan/" target="_blank" class="flex items-center justify-between bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] hover:opacity-90 text-white p-4 rounded-xl font-bold transition-all shadow-md">
+                            <span class="flex items-center"><i class="fa-brands fa-instagram text-2xl mr-3"></i> 公式Instagram</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-sm opacity-80"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-7">
+                    <div class="relative aspect-video w-full rounded-2xl overflow-hidden bg-zinc-950 border border-zinc-800 shadow-2xl group">
+                        <!-- 写真をカラーで鮮やかに表示 -->
+                        <div class="absolute inset-0 bg-cover bg-center opacity-85 saturate-110" style="background-image: url('https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80');"></div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-transparent opacity-80"></div>
+                        <div class="absolute inset-0 flex flex-col justify-center items-center p-4">
+                            <div class="w-16 h-16 rounded-full bg-barre-red/90 text-white flex items-center justify-center text-xl shadow-xl transition-transform duration-300 group-hover:scale-110 cursor-pointer">
+                                <i class="fa-solid fa-play ml-1"></i>
+                            </div>
+                            <p class="text-xs text-zinc-300 tracking-widest mt-4 font-bold uppercase font-futura">Pure Barre Concept Video</p>
+                        </div>
+                        <div class="absolute bottom-4 left-4 right-4 flex justify-between items-center text-[11px] text-zinc-400">
+                            <span><i class="fa-regular fa-clock mr-1"></i> 1:30 Concept Movie</span>
+                            <span class="font-futura tracking-widest text-white font-bold text-xs">LIFT. TONE. BURN.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Summer Campaign Section -->
+    <section id="campaign" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="font-futura text-barre-red font-black text-sm tracking-widest uppercase">Special Campaign</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-barre-black mt-2 mb-12">夏に向けたボディメイク応援キャンペーン</h2>
+            
+            <div class="relative bg-gradient-to-br from-zinc-900 to-zinc-950 rounded-3xl p-8 md:p-14 text-white shadow-2xl overflow-hidden border border-zinc-800">
+                <div class="absolute top-0 right-0 p-8 text-stroke font-futura font-black text-8xl tracking-tighter select-none hidden md:block">
+                    SUMMER
+                </div>
+                <div class="relative z-10 max-w-3xl mx-auto space-y-10">
+                    <div class="space-y-4">
+                        <span class="bg-barre-red text-white text-xs font-extrabold px-3 py-1 rounded tracking-wider uppercase">期間限定特典</span>
+                        <h3 class="text-3xl md:text-5xl font-black tracking-tight leading-tight">
+                            今なら、翌月会費が <span class="text-barre-red text-4xl md:text-6xl px-1">0円</span> に！
+                        </h3>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 text-left">
+                        <div class="bg-zinc-900/80 p-6 rounded-2xl border border-zinc-800 space-y-2">
+                            <div class="text-barre-red font-futura font-black text-xl">STEP 01</div>
+                            <div class="font-bold text-base text-zinc-100">初月のプランを選択</div>
+                            <p class="text-xs text-zinc-400">ご自身のライフスタイルに合わせたお好きな回数プランでスタートできます。</p>
+                        </div>
+                        <div class="bg-zinc-900/80 p-6 rounded-2xl border border-zinc-800 space-y-2 relative">
+                            <div class="absolute -top-2 right-4 bg-barre-red text-[10px] px-2 py-0.5 rounded font-black text-white">目玉特典</div>
+                            <div class="text-barre-red font-futura font-black text-xl">STEP 02</div>
+                            <div class="font-bold text-base text-zinc-100">翌月会費が0円（無料）</div>
+                            <p class="text-xs text-zinc-400">2ヶ月目の月会費は一切かかりません。まずは習慣化を強力にサポート！</p>
+                        </div>
+                        <div class="bg-zinc-900/80 p-6 rounded-2xl border border-zinc-800 space-y-2">
+                            <div class="text-barre-red font-futura font-black text-xl">STEP 03</div>
+                            <div class="font-bold text-base text-zinc-100">3ヶ月目から通常プラン</div>
+                            <p class="text-xs text-zinc-400">3ヶ月目以降から、ステップ1で選択したプランの通常月会費が発生します。</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-zinc-800 text-center">
+                        <p class="text-[11px] sm:text-xs text-zinc-400 leading-relaxed">
+                            ※初月15日以降のご入会の場合は、初月会費が半額となります。詳細は体験レッスン時にスタッフよりご説明いたします。<br>
+                            ※キャンペーンの適用には一定の継続条件がございます。
+                        </p>
+                    </div>
+
+                    <div class="pt-2">
+                        <a href="https://reserve.purebarre.jp/home" target="_blank" class="inline-block bg-barre-red hover:bg-barre-darkred text-white text-base font-bold py-4 px-12 rounded-full shadow-lg transition-all transform hover:scale-[1.02]">
+                            まずは無料体験レッスンを申し込む
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Classes Formats Section (色分け & 写真対応) -->
+    <section id="classes" class="py-20 bg-barre-gray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="font-futura text-barre-red font-black text-sm tracking-widest uppercase">Our Formats</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-barre-black">目的や気分に合わせた5つのクラス形式</h2>
+                <p class="text-sm text-zinc-500 font-medium leading-relaxed">
+                    Pure Barreでは、すべての方が無理なく、かつ確実に効果を実感できるよう、それぞれ異なるアプローチを持つ独自のクラスを用意しています。
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Classic (Pink) -->
+                <div class="bg-white rounded-2xl border-t-4 border-t-pink-500 border-x border-b border-barre-border shadow-sm flex flex-col justify-between overflow-hidden transition-all hover:shadow-lg group">
+                    <div class="relative h-44 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=600&q=80" alt="Classic Class" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                        <span class="absolute bottom-3 left-4 text-white font-futura font-black text-lg tracking-wider lowercase">classic</span>
+                    </div>
+                    <div class="p-6 flex-grow space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-pink-600 font-bold text-xs">シグネチャーワークアウト</span>
+                            <span class="bg-pink-50 text-pink-600 text-[10px] font-bold px-2 py-1 rounded">50 Mins</span>
+                        </div>
+                        <p class="text-sm text-zinc-600 leading-relaxed font-medium">
+                            Pure Barreの原点となるシグネチャークラス。バレエバーを使用し、等尺性運動（アイソメトリック）をベースにした小さな動きで、全身のインナーマッスルを極限まで引き締めます。
+                        </p>
+                    </div>
+                    <div class="px-6 pb-6 text-xs font-bold text-pink-500 flex items-center space-x-1 border-t border-zinc-100 pt-4">
+                        <i class="fa-solid fa-circle-dot mr-1"></i> <span>ターゲット：引き締め / 体幹 / 姿勢改善</span>
+                    </div>
+                </div>
+
+                <!-- Empower (Blue) -->
+                <div class="bg-white rounded-2xl border-t-4 border-t-blue-600 border-x border-b border-barre-border shadow-sm flex flex-col justify-between overflow-hidden transition-all hover:shadow-lg group">
+                    <div class="relative h-44 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=600&q=80" alt="Empower Class" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                        <span class="absolute bottom-3 left-4 text-white font-futura font-black text-lg tracking-wider lowercase">empower</span>
+                    </div>
+                    <div class="p-6 flex-grow space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-blue-600 font-bold text-xs">カーディオリズム</span>
+                            <span class="bg-blue-50 text-blue-600 text-[10px] font-bold px-2 py-1 rounded">45 Mins</span>
+                        </div>
+                        <p class="text-sm text-zinc-600 leading-relaxed font-medium">
+                            バーエクササイズに有酸素運動（カーディオ）をミックスした、脂肪燃焼に特化した高テンポクラス。アンクルウエイトやプラットフォームを使い、心拍数を上げて代謝を最大化します。
+                        </p>
+                    </div>
+                    <div class="px-6 pb-6 text-xs font-bold text-blue-600 flex items-center space-x-1 border-t border-zinc-100 pt-4">
+                        <i class="fa-solid fa-circle-dot mr-1"></i> <span>ターゲット：脂肪燃焼 / 持久力アップ</span>
+                    </div>
+                </div>
+
+                <!-- Align (Baby Blue) -->
+                <div class="bg-white rounded-2xl border-t-4 border-t-sky-400 border-x border-b border-barre-border shadow-sm flex flex-col justify-between overflow-hidden transition-all hover:shadow-lg group">
+                    <div class="relative h-44 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=600&q=80" alt="Align Class" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                        <span class="absolute bottom-3 left-4 text-white font-futura font-black text-lg tracking-wider lowercase">align</span>
+                    </div>
+                    <div class="p-6 flex-grow space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-sky-500 font-bold text-xs">マインド＆リカバリー</span>
+                            <span class="bg-sky-50 text-sky-500 text-[10px] font-bold px-2 py-1 rounded">50 Mins</span>
+                        </div>
+                        <p class="text-sm text-zinc-600 leading-relaxed font-medium">
+                            筋力トレーニング要素に、深いストレッチとマインドフルネスを融合。身体のバランスを整え、柔軟性を高めることで、関節の可動域を広げリカバリーを促す現代人に最適なクラスです。
+                        </p>
+                    </div>
+                    <div class="px-6 pb-6 text-xs font-bold text-sky-500 flex items-center space-x-1 border-t border-zinc-100 pt-4">
+                        <i class="fa-solid fa-circle-dot mr-1"></i> <span>ターゲット：柔軟性 / リカバリー / ストレス解消</span>
+                    </div>
+                </div>
+
+                <!-- Define (Red) -->
+                <div class="bg-white rounded-2xl border-t-4 border-t-barre-red border-x border-b border-barre-border shadow-sm flex flex-col justify-between overflow-hidden transition-all hover:shadow-lg group">
+                    <div class="relative h-44 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1605296867304-46d5465a25f1?auto=format&fit=crop&w=600&q=80" alt="Define Class" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                        <span class="absolute bottom-3 left-4 text-white font-futura font-black text-lg tracking-wider lowercase">define</span>
+                    </div>
+                    <div class="p-6 flex-grow space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-barre-red font-bold text-xs">ストレングストレーニング</span>
+                            <span class="bg-red-50 text-barre-red text-[10px] font-bold px-2 py-1 rounded">50 Mins</span>
+                        </div>
+                        <p class="text-sm text-zinc-600 leading-relaxed font-medium">
+                            バーの技術とダンベルなどのウエイトトレーニングを巧みにブレンド。正しいフォームを維持しながら筋肉に負荷をかけ、メリハリのある美しい筋肉のラインを形作ります。
+                        </p>
+                    </div>
+                    <div class="px-6 pb-6 text-xs font-bold text-barre-red flex items-center space-x-1 border-t border-zinc-100 pt-4">
+                        <i class="fa-solid fa-circle-dot mr-1"></i> <span>ターゲット：筋力向上 / 美しいボディライン</span>
+                    </div>
+                </div>
+
+                <!-- Reform (Orange) -->
+                <div class="bg-white rounded-2xl border-t-4 border-t-orange-500 border-x border-b border-barre-border shadow-sm flex flex-col justify-between overflow-hidden transition-all hover:shadow-lg group lg:col-span-1 md:col-span-2">
+                    <div class="relative h-44 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=600&q=80" alt="Reform Class" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                        <span class="absolute bottom-3 left-4 text-white font-futura font-black text-lg tracking-wider lowercase">reform</span>
+                    </div>
+                    <div class="p-6 flex-grow space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="font-futura font-black text-2xl tracking-tight text-orange-500 lowercase">reform</span>
+                            <span class="bg-orange-50 text-orange-500 text-[10px] font-bold px-2 py-1 rounded">50 Mins</span>
+                        </div>
+                        <div class="h-[2.5px] bg-orange-500 w-12"></div>
+                        <p class="text-sm text-zinc-600 leading-relaxed font-medium">
+                            ピラティスのリフォーマーからインスパイアされた、レジスタンスバンドとスライダーを活用するクラス。常に抵抗を感じながらコントロールされた動きを行うことで、コアを徹底的に強化します。
+                        </p>
+                    </div>
+                    <div class="pt-6 text-xs font-bold text-orange-500 flex items-center space-x-1">
+                        <i class="fa-solid fa-circle-dot mr-1"></i> <span>ターゲット：コア強化 / 体幹の安定</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructor Section (Kristin Introduction - New with "Kristin pic.jpg") -->
+    <section id="kristin" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5 text-center">
+                    <div class="relative inline-block">
+                        <div class="absolute inset-0 bg-yellow-400 rounded-3xl transform rotate-3 scale-102"></div>
+                        <!-- 指定されたカラーの "Kristin pic.jpg" を確実に使用して表示 -->
+                        <div class="relative bg-zinc-100 rounded-3xl overflow-hidden aspect-[1/1] w-72 md:w-80 shadow-xl mx-auto border-4 border-white transition-all duration-300 hover:scale-[1.02]">
+                            <img src="Kristin pic.jpg" alt="Kristin" class="w-full h-full object-cover object-center saturate-110">
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="space-y-1">
+                        <div class="inline-flex items-center space-x-2 bg-yellow-400 text-zinc-900 px-3 py-1 rounded-full text-xs font-black tracking-wider uppercase mb-2">
+                            <span>NEW INSTRUCTOR</span>
+                        </div>
+                        <span class="font-futura text-barre-red font-black text-xs tracking-widest uppercase block">Master Trainer</span>
+                        <h2 class="text-3xl font-black text-barre-black tracking-tight">Kristin</h2>
+                        <p class="text-xs text-zinc-400 font-bold">マスター・トレーナー：クリスティン</p>
+                    </div>
+                    <div class="h-[3px] bg-barre-red w-16"></div>
+                    <!-- 本場アメリカそのままのレッスンを自由が丘で実施中というスマートな文章 -->
+                    <div class="text-sm text-zinc-600 leading-relaxed space-y-4 font-medium">
+                        <p class="text-base text-zinc-800 font-bold">
+                            アメリカ国内8つのスタジオでマスタートレーナーを歴任したクリスティンが新加入！
+                        </p>
+                        <p>
+                            2016年にロサンゼルスでPure Barre指導キャリアをスタートし、カリフォルニアやシカゴなど全米各地でリードティーチャーやマスタートレーナーを務めてきた最高峰のインストラクター。ミュージカル舞台の経験を活かした、エネルギッシュで情熱あふれる指導が魅力です。
+                        </p>
+                        <p class="text-barre-red font-bold text-base border-l-4 border-barre-red pl-4 py-1">
+                            「全米で愛され続ける本場アメリカそのままの熱気と洗練された最高峰のレッスンを、ここ自由が丘でダイレクトにお届けします！」
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-barre-sand border-t border-barre-border">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="font-futura text-barre-red font-black text-sm tracking-widest uppercase">Pricing</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-barre-black mt-2 mb-4">明確な料金プラン</h2>
+            <p class="text-sm text-zinc-500 font-medium mb-16 max-w-lg mx-auto">
+                あなたのライフスタイルや目標の頻度に合わせて選べる3つのシンプルなプランをご用意しています。
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+                <!-- 月4回 -->
+                <div class="bg-white rounded-2xl border border-barre-border p-8 shadow-sm text-left space-y-6">
+                    <div class="space-y-1">
+                        <h3 class="font-bold text-lg text-barre-black">月4回プラン</h3>
+                        <p class="text-xs text-zinc-400">まずは週1回からマイペースに始めたい方</p>
+                    </div>
+                    <div class="flex items-baseline text-barre-black">
+                        <span class="text-sm font-bold">¥</span>
+                        <span class="text-4xl font-black font-futura tracking-tight ml-0.5">11,000</span>
+                        <span class="text-xs text-zinc-500 font-bold ml-1">/ 月 (税込)</span>
+                    </div>
+                    <ul class="text-xs text-zinc-500 space-y-3 pt-4 border-t border-zinc-100">
+                        <li><i class="fa-solid fa-check text-barre-red mr-2"></i>すべてのクラス形式を選択可能</li>
+                        <li><i class="fa-solid fa-check text-barre-red mr-2"></i>自由が丘スタジオ所属</li>
+                    </ul>
+                </div>
+
+                <!-- 通い放題 (Featured) -->
+                <div class="bg-white rounded-2xl border-2 border-barre-red p-8 shadow-xl text-left space-y-6 relative md:-translate-y-4">
+                    <div class="absolute top-0 right-1/2 translate-x-1/2 -translate-y-1/2 bg-barre-red text-white text-[10px] uppercase tracking-widest font-black px-4 py-1 rounded-full whitespace-nowrap">
+                        RECOMMENDED
+                    </div>
+                    <div class="space-y-1">
+                        <h3 class="font-bold text-xl text-barre-black">通い放題プラン</h3>
+                        <p class="text-xs text-zinc-400">最短で効果を出し、理想の身体をキープしたい方</p>
+                    </div>
+                    <div class="flex items-baseline text-barre-red">
+                        <span class="text-sm font-bold">¥</span>
+                        <span class="text-5xl font-black font-futura tracking-tight ml-0.5">23,000</span>
+                        <span class="text-xs text-zinc-500 font-bold ml-1">/ 月 (税込)</span>
+                    </div>
+                    <ul class="text-xs text-zinc-600 space-y-3 pt-4 border-t border-zinc-100 font-medium">
+                        <li><i class="fa-solid fa-check text-barre-red mr-2"></i>回数制限なしで毎日でも受講可能</li>
+                        <li><i class="fa-solid fa-check text-barre-red mr-2"></i>1日複数クラス of 受講もOK</li>
+                        <li><i class="fa-solid fa-check text-barre-red mr-2"></i>最速でのボディメイクに最適</li>
+                    </ul>
+                </div>
+
+                <!-- 月8回 -->
+                <div class="bg-white rounded-2xl border border-barre-border p-8 shadow-sm text-left space-y-6">
+                    <div class="space-y-1">
+                        <h3 class="font-bold text-lg text-barre-black">月8回プラン</h3>
+                        <p class="text-xs text-zinc-400">週2回のリズムでしっかりと体幹を鍛えたい方</p>
+                    </div>
+                    <div class="flex items-baseline text-barre-black">
+                        <span class="text-sm font-bold">¥</span>
+                        <span class="text-4xl font-black font-futura tracking-tight ml-0.5">20,000</span>
+                        <span class="text-xs text-zinc-500 font-bold ml-1">/ 月 (税込)</span>
+                    </div>
+                    <ul class="text-xs text-zinc-500 space-y-3 pt-4 border-t border-zinc-100">
+                        <li><i class="fa-solid fa-check text-barre-red mr-2"></i>すべてのクラス形式を選択可能</li>
+                        <li><i class="fa-solid fa-check text-barre-red mr-2"></i>バランスよく継続したい方向け</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Access & Map Section -->
+    <section id="access" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="space-y-1">
+                        <span class="font-futura text-barre-red font-black text-xs tracking-widest uppercase block">Studio Access</span>
+                        <h2 class="text-3xl font-black text-barre-black">自由が丘スタジオへのアクセス</h2>
+                    </div>
+                    <div class="h-[3px] bg-barre-red w-16"></div>
+                    
+                    <div class="space-y-4 text-sm font-medium text-zinc-600">
+                        <div class="flex items-start space-x-3">
+                            <i class="fa-solid fa-location-dot text-barre-red text-base mt-1"></i>
+                            <div>
+                                <p class="font-bold text-barre-black text-base">Pure Barre 自由が丘</p>
+                                <p class="text-xs text-zinc-400 mt-0.5">東京都目黒区自由が丘周辺（詳しくはマップをご覧ください）</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fa-solid fa-phone text-barre-red text-base mt-1"></i>
+                            <div>
+                                <p class="font-bold text-barre-black text-base font-futura">03-5729-5925</p>
+                                <p class="text-xs text-zinc-400 mt-0.5">お電話でのご質問・お問い合わせもお気軽にどうぞ</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="p-5 bg-barre-gray rounded-2xl border border-barre-border space-y-2">
+                        <p class="text-xs font-bold text-barre-charcoal"><i class="fa-solid fa-circle-info mr-1 text-barre-red"></i> ご来店の皆さまへ</p>
+                        <p class="text-xs text-zinc-500 leading-relaxed">
+                            当スタジオは大人専用ではなく、年齢・性別を問わずすべての方にオープンなフィットネス空間を提供しています。運動が苦手な方やバーエクササイズが初めての方でも、経験豊富なマスタートレーナーやインストラクターが丁寧にサポートしますのでご安心ください。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7">
+                    <div class="w-full aspect-[4/3] rounded-3xl overflow-hidden border border-barre-border shadow-md relative">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3243.6491757138374!2d139.66632427632612!3d35.611746433221084!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018f519b5bfb445%3A0x60ee5ec250fb466c!2z6Ieq55Sx4OE5Lii6aeF!5e0!3m2!1sja!2sjp!4v1710000000000!5m2!1sja!2sjp" 
+                            class="w-full h-full border-0" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom CTA Sticky Area -->
+    <section class="bg-gradient-to-r from-barre-black to-zinc-900 text-white py-12 text-center border-t border-zinc-800">
+        <div class="max-w-4xl mx-auto px-4 space-y-6">
+            <h3 class="text-2xl md:text-3xl font-black">理想の自分を、今からスタート。</h3>
+            <p class="text-sm text-zinc-400 max-w-xl mx-auto">
+                体験枠には限りがございます。夏本番に向けて、まずはお得なこの機会に最初のステップを踏み出してみませんか？
+            </p>
+            <div>
+                <a href="https://reserve.purebarre.jp/home" target="_blank" class="inline-block bg-barre-red hover:bg-barre-darkred text-white text-base font-bold py-4 px-12 rounded-full shadow-2xl transition-all transform hover:scale-[1.02]">
+                    無料体験レッスンの予約はこちら <i class="fa-regular fa-calendar-check ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-zinc-950 text-zinc-500 text-center text-xs border-t border-zinc-900 space-y-4">
+        <div class="flex items-center justify-center space-x-2">
+            <span class="font-futura text-zinc-400 font-bold tracking-wider lowercase">pure barre</span>
+            <span class="text-[10px] border-l border-zinc-700 pl-2">自由が丘スタジオ</span>
+        </div>
+        <p>&copy; 2026 Pure Barre Jiyugaoka. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
